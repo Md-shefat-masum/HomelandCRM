@@ -1,0 +1,13 @@
+.header_logo {
+    padding-top: 8px;
+}
+
+.header_login_link {
+    color: white;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    &:hover {
+        color: var(--brand_yellow);
+    }
+}
